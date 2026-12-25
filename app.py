@@ -1,7 +1,7 @@
 import streamlit as st
 
-from src.market_data import get_stock_price
-from src.agent import ask_agent
+from model.market_data import get_stock_price
+from model.agent import ask_agent
 
 st.set_page_config(
     page_title="Financial AI Agent",
