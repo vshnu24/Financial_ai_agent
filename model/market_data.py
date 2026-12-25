@@ -10,6 +10,11 @@ BASE_URL = "https://finnhub.io/api/v1"
 
 
 def get_stock_price(symbol):
+    if not isinstance(symbol, str) or not symbol.strip():
+        return {"error": "Stock symbol is required"}
+
+    if not API_KEY:
+        return {"error": "FINNHUB_API_KEY is missing in .env"}
 
     url = f"{BASE_URL}/quote"
 

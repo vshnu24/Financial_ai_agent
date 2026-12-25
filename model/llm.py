@@ -11,7 +11,7 @@ if not api_key:
     raise ValueError("GROQ_API_KEY is missing in .env")
 
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model=os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
     temperature=0,
     api_key=api_key
 )
