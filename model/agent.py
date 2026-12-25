@@ -1,21 +1,26 @@
-from langgraph.prebuilt import create_react_agent
+from langchain.agents import create_agent
 
 from model.llm import llm
 from model.tools import (
     stock_price_tool,
     calculate_return,
-    compare_stocks
+    compare_stocks,
+    search_financial_documents
 )
+
+from model.state import FinancialAgentState
 
 tools = [
     stock_price_tool,
     calculate_return,
-    compare_stocks
+    compare_stocks,
+    search_financial_documents
 ]
 
-agent = create_react_agent(
+agent = create_agent(
     model=llm,
-    tools=tools
+    tools=tools,
+    state_schema=FinancialAgentState
 )
 
 

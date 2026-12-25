@@ -1,6 +1,12 @@
 from langchain.tools import tool
 from model.market_data import get_stock_price
+from model.rag import retrieve_information
 
+@tool
+def search_financial_documents(query: str):
+    """Search uploaded financial reports using RAG."""
+
+    return retrieve_information(query)
 
 @tool
 def stock_price_tool(symbol: str):

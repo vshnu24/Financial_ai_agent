@@ -1,0 +1,83 @@
+
+COMPANY FINANCIAL REPORT
+
+Company Name: Infosys Limited
+Industry: Information Technology Services
+Stock Symbol: INFY
+Stock Exchange: NSE / BSE
+Financial Year: 2024-2025
+Reporting Date: 31 March 2025
+Currency: Indian Rupees (INR)
+Unit: Crore
+
+1. REVENUE DETAILS
+
+Revenue from Operations: 162990
+Other Income: 3600
+Total Income: 166590
+
+Previous Year Revenue: 153670
+
+2. EXPENSE DETAILS
+
+Employee Benefit Expenses: 85950
+Technical Subcontractor Costs: 12937
+Travel Expenses: 1894
+Software Packages and Others: 15911
+Communication Expenses: 620
+Consultancy Charges: 1655
+Depreciation and Amortization: 4812
+Finance Costs: 416
+Other Expenses: 4787
+
+Total Expenses: 128982
+
+3. PROFIT DETAILS
+
+Profit Before Tax: 37608
+Tax Expense: 10858
+Net Profit: 26750
+
+Previous Year Net Profit: 26248
+
+4. OPERATING PERFORMANCE
+
+Gross Profit: 49643
+Operating Expenses: 15219
+Operating Profit: 34424
+Operating Margin: 21.1%
+
+5. FINANCIAL GROWTH
+
+Revenue Growth: 6.1%
+Net Profit Growth: 1.9%
+Operating Profit Growth: 8.4%
+
+6. BUSINESS HIGHLIGHTS
+
+Free Cash Flow: 34549
+Consolidated Cash and Investments: 47549
+Dividend Per Share: 43
+Large Deal Total Contract Value: 11.6 Billion USD
+
+7. FINANCIAL SUMMARY
+
+Infosys Limited generated consolidated revenue
+of Rs. 162990 crore in FY 2025.
+
+Total expenses were Rs. 128982 crore.
+
+The company recorded a profit before tax
+of Rs. 37608 crore.
+
+Net profit reached Rs. 26750 crore.
+
+Revenue increased by 6.1 percent compared
+to the previous financial year.
+
+Operating margin was 21.1 percent.
+
+The company generated free cash flow
+of Rs. 34549 crore.
+
+END OF REPORT
